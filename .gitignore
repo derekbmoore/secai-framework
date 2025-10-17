@@ -1,0 +1,187 @@
+#############################################
+# SecAI Framework - Data Protection
+# 
+# CRITICAL: This .gitignore prevents customer
+# data from being committed to GitHub
+#############################################
+
+#############################################
+# Customer Data (MOST IMPORTANT!)
+#############################################
+
+# Output folder - Generated assessment data
+3-Data/Output/*.json
+3-Data/Output/*.csv
+3-Data/Output/*.txt
+3-Data/Output/**/*.json
+3-Data/Output/**/*.csv
+3-Data/Output/**/*.txt
+
+# Input folder - Customer-specific inputs
+3-Data/Input/*.json
+3-Data/Input/*.csv
+3-Data/Input/*.txt
+3-Data/Input/**/*.json
+3-Data/Input/**/*.csv
+3-Data/Input/**/*.txt
+
+# Keep READMEs and .gitignore in data folders
+!3-Data/Output/README.md
+!3-Data/Output/.gitignore
+!3-Data/Input/README.md
+!3-Data/Input/.gitignore
+
+# Archive folder - Historical customer data
+Archive/**/*.json
+Archive/**/*.csv
+Archive/**/subscriptions.json
+Archive/**/scope.json
+Archive/**/management_groups.json
+
+# Generated reports with customer data
+5-Reports/*_customer_*.html
+5-Reports/*_CUSTOMER_*.html
+
+#############################################
+# OS Files
+#############################################
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+#############################################
+# Python
+#############################################
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+nosetests.xml
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+#############################################
+# PowerShell
+#############################################
+*.ps1.bak
+*.ps1~
+
+#############################################
+# IDE
+#############################################
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+*~
+tags
+.viminfo
+
+#############################################
+# Logs and temporary files
+#############################################
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+.cache/
+tmp/
+temp/
+
+#############################################
+# Azure CLI
+#############################################
+.azure/
+
+#############################################
+# Compressed files (keep templates)
+#############################################
+*.zip
+!Citrix-Transfer-Package.zip
+
+#############################################
+# Binary files with customer data
+#############################################
+*_customer_*.xlsx
+*_CUSTOMER_*.xlsx
+*_customer_*.pptx
+*_CUSTOMER_*.pptx
+
+# Keep template files
+!4-Templates/*.xlsx
+!4-Templates/*.csv
+
+#############################################
+# Keep important files
+#############################################
+!README.md
+!.gitignore
+!LICENSE
+!*.md
+
